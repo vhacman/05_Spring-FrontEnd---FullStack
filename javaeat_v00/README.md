@@ -1,11 +1,49 @@
-# JavaEat (versione precedente)
+<div align="center">
 
-Versione precedente del progetto JavaEat prima del refactoring. Contiene solo gli artifact di compilazione Maven (`target/`).
+# JavaEat v00 — Food Delivery (bozza iniziale)
 
-Per le versioni aggiornate, vedere: [`05_SpringBoot-Backend/javaeat_v01/`](../../05_SpringBoot-Backend/javaeat_v01/) e [`05_SpringBoot-Backend/javaeat_v02/`](../../05_SpringBoot-Backend/javaeat_v02/)
+**Java 21 | Spring Boot | MySQL**
 
-## Descrizione
+</div>
 
-Prima versione della piattaforma food delivery. Successivamente suddivisa nelle versioni v01 e v02 con DTO Pattern e relazioni M:N.
+Bozza iniziale della piattaforma food delivery JavaEat. Contiene la struttura di base delle entita e dei repository prima del refactoring e dell'introduzione del DTO Pattern.
 
-**Stack:** Java 21, Spring Boot, Spring Data JPA, MySQL
+## Funzionalita
+
+- Struttura iniziale delle entita JPA (ristoranti, ordini, rider)
+- Repository base con Spring Data JPA
+- Prima implementazione delle REST API
+
+## Stack
+
+| Tecnologia | Ruolo |
+|------------|-------|
+| Java 21 | Linguaggio |
+| Spring Boot | Framework principale |
+| Spring Data JPA | Persistenza dati (Hibernate) |
+| MySQL | Database relazionale |
+| Maven | Build automation |
+
+## Progressione JavaEat
+
+```
+javaeat_v00  ──►  javaeat  ──►  javaeat_v01  ──►  javaeat_v02
+  (qui)          (originale)   (DTO Pattern)    (M:N · analytics)
+```
+
+## Nota — Solo artifact Maven
+
+Questa cartella contiene l'output di compilazione (`target/`).
+Per le versioni successive con sorgente completo vedere:
+- [`javaeat_v01/`](../javaeat_v01/) — DTO Pattern manuale
+- [`javaeat_v02/`](../javaeat_v02/) — relazioni M:N e analytics
+
+---
+
+<div align="center">
+
+**Hacman Viorica Gabriela** | Generation Italy — Java Full Stack Developer
+
+[Torna a Spring & FrontEnd](../README.md)
+
+</div>

@@ -1,11 +1,42 @@
-# Dinner (versione originale)
+<div align="center">
 
-Versione originale del progetto Dinner. Contiene solo gli artifact di compilazione Maven (`target/`).
+# Dinner — Gestionale Ordinazioni Ristorante
 
-Per il codice sorgente completo e la documentazione, vedere: [`05_SpringBoot-Backend/Dinner/`](../../05_SpringBoot-Backend/Dinner/)
+**Java 21 | Spring Boot | Thymeleaf | MySQL**
 
-## Descrizione
+</div>
 
-Gestionale per ordinazioni al ristorante. Gestisce ordini, piatti e tavoli tramite REST API Spring Boot.
+Applicazione web per la gestione delle ordinazioni in un ristorante. Interfaccia server-side realizzata con Thymeleaf, persistenza dati con Spring Data JPA e MySQL.
 
-**Stack:** Java 21, Spring Boot, Spring Data JPA, Thymeleaf, MySQL
+## Funzionalita
+
+- Gestione del menu (piatti e categorie)
+- Gestione tavoli e coperti
+- Registrazione e consultazione degli ordini
+- Interfaccia web con Thymeleaf
+
+## Stack
+
+| Tecnologia | Ruolo |
+|------------|-------|
+| Java 21 | Linguaggio |
+| Spring Boot | Framework principale |
+| Spring Data JPA | Persistenza dati (Hibernate) |
+| Thymeleaf | Template engine (frontend) |
+| MySQL | Database relazionale |
+| Maven | Build automation |
+
+## Nota — Solo artifact Maven
+
+Questa cartella contiene l'output di compilazione (`target/`).
+Il codice sorgente completo si trova in: [`05_SpringBoot-Backend/Dinner/`](../../05_SpringBoot-Backend/Dinner/)
+
+---
+
+<div align="center">
+
+**Hacman Viorica Gabriela** | Generation Italy — Java Full Stack Developer
+
+[Torna a Spring & FrontEnd](../README.md)
+
+</div>

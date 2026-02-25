@@ -1,11 +1,41 @@
-# WebClinic (versione originale)
+<div align="center">
 
-Versione originale del progetto WebClinic. Contiene solo gli artifact di compilazione Maven (`target/`).
+# WebClinic — Gestionale Clinica Medica
 
-Per il codice sorgente completo e la documentazione, vedere: [`05_SpringBoot-Backend/webclinic/`](../../05_SpringBoot-Backend/webclinic/)
+**Java 21 | Spring Boot | MySQL**
 
-## Descrizione
+</div>
 
-Gestionale web per una clinica medica. Gestisce pazienti, medici e appuntamenti tramite REST API Spring Boot.
+Applicazione REST per la gestione di una clinica medica. Permette di amministrare pazienti, medici e appuntamenti tramite API Spring Boot con persistenza su MySQL.
 
-**Stack:** Java 21, Spring Boot, Spring Data JPA, MySQL
+## Funzionalita
+
+- Anagrafica pazienti e cartelle cliniche
+- Gestione medici e specializzazioni
+- Prenotazione e gestione appuntamenti
+- REST API per consultazione e modifica dei dati
+
+## Stack
+
+| Tecnologia | Ruolo |
+|------------|-------|
+| Java 21 | Linguaggio |
+| Spring Boot | Framework principale |
+| Spring Data JPA | Persistenza dati (Hibernate) |
+| MySQL | Database relazionale |
+| Maven | Build automation |
+
+## Nota — Solo artifact Maven
+
+Questa cartella contiene l'output di compilazione (`target/`).
+Il codice sorgente completo si trova in: [`05_SpringBoot-Backend/webclinic/`](../../05_SpringBoot-Backend/webclinic/)
+
+---
+
+<div align="center">
+
+**Hacman Viorica Gabriela** | Generation Italy — Java Full Stack Developer
+
+[Torna a Spring & FrontEnd](../README.md)
+
+</div>

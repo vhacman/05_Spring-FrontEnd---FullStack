@@ -1,11 +1,41 @@
-# PCConfigurator (versione originale)
+<div align="center">
 
-Versione originale del progetto PC Configurator. Contiene solo gli artifact di compilazione Maven (`target/`).
+# PCConfigurator — Configuratore PC Personalizzati
 
-Per il codice sorgente completo e la documentazione, vedere: [`05_SpringBoot-Backend/pcconfigurator/`](../../05_SpringBoot-Backend/pcconfigurator/)
+**Java 21 | Spring Boot | MySQL**
 
-## Descrizione
+</div>
 
-Configuratore di PC personalizzati. Gestisce componenti hardware e configurazioni tramite REST API Spring Boot.
+Applicazione REST per la configurazione di PC su misura. Permette di gestire componenti hardware e assemblarli in configurazioni personalizzate tramite API Spring Boot.
 
-**Stack:** Java 21, Spring Boot, Spring Data JPA, MySQL
+## Funzionalita
+
+- Catalogo componenti hardware (CPU, RAM, GPU, storage, ecc.)
+- Creazione e gestione configurazioni personalizzate
+- Verifica compatibilita tra componenti
+- REST API per consultazione e modifica
+
+## Stack
+
+| Tecnologia | Ruolo |
+|------------|-------|
+| Java 21 | Linguaggio |
+| Spring Boot | Framework principale |
+| Spring Data JPA | Persistenza dati (Hibernate) |
+| MySQL | Database relazionale |
+| Maven | Build automation |
+
+## Nota — Solo artifact Maven
+
+Questa cartella contiene l'output di compilazione (`target/`).
+Il codice sorgente completo si trova in: [`05_SpringBoot-Backend/pcconfigurator/`](../../05_SpringBoot-Backend/pcconfigurator/)
+
+---
+
+<div align="center">
+
+**Hacman Viorica Gabriela** | Generation Italy — Java Full Stack Developer
+
+[Torna a Spring & FrontEnd](../README.md)
+
+</div>
